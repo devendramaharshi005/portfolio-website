@@ -28,6 +28,8 @@ This portfolio is built with modern web development technologies to create a fas
 - **Vercel**: Deployment platform for modern web applications.
 - **Node.js**: Used for backend functionality and server-side rendering.
 
+Rahul Nyati
+
 ---
 
 ## 📸 Screenshot
